@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string-array name="activity_levels">
+        <item>Low</item>
+        <item>Moderate</item>
+        <item>High</item>
+    </string-array>
+</resources>
